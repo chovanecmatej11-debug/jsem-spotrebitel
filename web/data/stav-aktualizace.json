@@ -1,10 +1,10 @@
 {
  "rizikove-weby": {
-  "naposledy_pokus": "2026-11-30T15:26+00:00",
+  "naposledy_pokus": "2026-12-01T22:37+00:00",
   "vysledek": "ok",
   "zprava": "",
-  "naposledy_uspech": "2026-11-30T15:26+00:00",
-  "pocet": 1362,
+  "naposledy_uspech": "2026-12-01T22:37+00:00",
+  "pocet": 1361,
   "predchozi_pocet": 1362
  },
  "firmy": {
@@ -16,10 +16,10 @@
   "predchozi_pocet": 34542
  },
  "benzinky": {
-  "naposledy_pokus": "2026-11-30T15:26+00:00",
+  "naposledy_pokus": "2026-12-01T22:37+00:00",
   "vysledek": "ok",
   "zprava": "",
-  "naposledy_uspech": "2026-11-30T15:26+00:00",
+  "naposledy_uspech": "2026-12-01T22:37+00:00",
   "pocet": 66,
   "predchozi_pocet": 66
  },
