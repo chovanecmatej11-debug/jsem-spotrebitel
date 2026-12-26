@@ -1,9 +1,9 @@
 {
  "rizikove-weby": {
-  "naposledy_pokus": "2026-12-25T11:30+00:00",
+  "naposledy_pokus": "2026-12-26T10:58+00:00",
   "vysledek": "ok",
   "zprava": "",
-  "naposledy_uspech": "2026-12-25T11:30+00:00",
+  "naposledy_uspech": "2026-12-26T10:58+00:00",
   "pocet": 1434,
   "predchozi_pocet": 1434
  },
@@ -16,19 +16,19 @@
   "predchozi_pocet": 34542
  },
  "benzinky": {
-  "naposledy_pokus": "2026-12-25T11:30+00:00",
+  "naposledy_pokus": "2026-12-26T10:58+00:00",
   "vysledek": "ok",
   "zprava": "",
-  "naposledy_uspech": "2026-12-25T11:30+00:00",
+  "naposledy_uspech": "2026-12-26T10:58+00:00",
   "pocet": 66,
   "predchozi_pocet": 66
  },
  "vyrobky": {
-  "naposledy_pokus": "2026-12-25T11:30+00:00",
+  "naposledy_pokus": "2026-12-26T10:58+00:00",
   "vysledek": "ok",
   "zprava": "",
-  "naposledy_uspech": "2026-12-25T11:30+00:00",
+  "naposledy_uspech": "2026-12-26T10:58+00:00",
   "pocet": 8843,
-  "predchozi_pocet": 8828
+  "predchozi_pocet": 8843
  }
 }
